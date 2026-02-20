@@ -1,0 +1,23 @@
+# PDF Parser Project - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core PDF parsing
+PyMuPDF>=1.23.0          # fitz - layout-aware PDF reading, image/drawing extraction
+pdfplumber>=0.10.0       # Table extraction and text layout
+pdfminer.six>=20221105   # Text fallback (pdfplumber dependency)
+camelot-py[base]>=0.11.0 # Advanced table extraction (lattice + stream)
+
+# Image processing
+Pillow>=10.0.0           # Image manipulation, OCR preprocessing
+opencv-python>=4.8.0     # Image analysis, chart detection helpers
+
+# OCR (optional but recommended)
+pytesseract>=0.3.10      # Tesseract OCR wrapper
+
+# Data handling
+pandas>=2.0.0            # DataFrame operations, CSV/Markdown export
+tabulate>=0.9.0          # pandas .to_markdown() support
+
+# Camelot backends (install at least one)
+# ghostscript             # System-level install required OR
+# pypdfium2>=4.0.0        # Pure-Python alternative backend for camelot
